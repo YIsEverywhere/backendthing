@@ -1,6 +1,7 @@
 # GD Collabs Backend - Showcase Version
 
-> **Note**: This is a display only version of the backend code, created for educational purposes.  
+> **Note**: This is a display only version of the backend code, created for you and provides no functionality.
+> Even with the frontend it will not function properly due to the lack of sensitive info being removed from the code.
 > Sensitive information has been removed and code has been commented for readability.
 
 ## What is this?
